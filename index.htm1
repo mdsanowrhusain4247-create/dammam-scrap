@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Favicon (Browser Tab Icon) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f172a'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-size='60'>♻️</text></svg>" />
+
+  <!-- Google SEO Title & Description (Arabic + English) -->
+  <title>Dammam Scrap Buyer | شراء سكراب الدمام - حسن 0511597272</title>
+  <meta name="description" content="شراء جميع أنواع السكراب في كل أحياء الدمام والمناطق المجاورة بأعلى الأسعار كاش: حديد، نحاس، ستيل، ألمنيوم، مكيفات، مواتير وإلكترونيات. تواصل مع حسن: 0511597272. We buy all kinds of scrap across all of Dammam & nearby areas." />
+  <meta name="keywords" content="شراء سكراب الدمام, سكراب الدمام, شراء حديد مستعمل الدمام, شراء نحاس الدمام, شراء مكيفات سكراب الدمام, سكراب الخضرية الدمام, Dammam Scrap Buyer, Scrap Buyer Dammam 0511597272, Buy Scrap Metal Dammam Khobar Jubail" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph (WhatsApp / Facebook Link Preview) -->
+  <meta property="og:title" content="Dammam Scrap Buyer | شراء سكراب الدمام (0511597272)" />
+  <meta property="og:description" content="All Dammam & Nearby Areas! We buy Iron, Copper, Steel, Aluminum, AC, Motors & Electronics at best cash prices. Contact Hasan: 0511597272" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Local Business Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RecyclingCenter",
+    "name": "Dammam Scrap Buyer | شراء سكراب الدمام",
+    "description": "Buying all kinds of metal, iron, copper, steel, aluminum, AC, motors, cables, and electronic scrap in all of Dammam and surrounding areas, Saudi Arabia.",
+    "telephone": "+966511597272",
+    "founder": {
+      "@type": "Person",
+      "name": "Hasan"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dammam",
+      "addressRegion": "Eastern Province",
+      "addressCountry": "SA"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "26.4207",
+      "longitude": "50.0888"
+    },
+    "areaServed": [
+      "All Dammam Areas",
+      "Al Khudariyah Dammam",
+      "Dammam Industrial City 1 & 2",
+      "Al Khobar",
+      "Dhahran",
+      "Jubail",
+      "Qatif",
+      "Saihat",
+      "Ras Tanura",
+      "Abqaiq",
+      "Al-Ahsa"
+    ],
+    "openingHours": "Mo-Su 07:00-23:00",
+    "priceRange": "$$$"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Hind+Siliguri:wght@400;600;700&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #0f172a;
+      --secondary: #1e293b;
+      --accent: #f59e0b;
+      --accent-hover: #d97706;
+      --whatsapp: #25D366;
+      --whatsapp-dark: #128C7E;
+      --light: #f8fafc;
+      --text: #334155;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', 'Cairo', 'Hind Siliguri', sans-serif;
+      background-color: var(--light);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 70px;
+    }
+
+    .top-bar {
+      background: #020617;
+      color: #cbd5e1;
+      font-size: 0.85rem;
+      text-align: center;
+      padding: 7px 15px;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    header {
+      background-color: var(--primary);
+      color: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    }
+
+    .nav-container {
+      max-width: 1150px;
+      margin: auto;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lang-buttons { display: flex; gap: 6px; }
+
+    .lang-btn {
+      background: var(--secondary);
+      color: var(--white);
+      border: 1px solid #475569;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+
+    .lang-btn.active, .lang-btn:hover {
+      background: var(--accent);
+      color: var(--primary);
+      border-color: var(--accent);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(30, 41, 59, 0.92)),
+                  radial-gradient(circle at top right, #f59e0b33, transparent);
+      color: var(--white);
+      padding: 65px 20px;
+      text-align: center;
+    }
+
+    .hero-content { max-width: 880px; margin: auto; }
+
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.15);
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      margin-bottom: 24px;
+    }
+
+    .contact-pill {
+      display: inline-block;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid #475569;
+      padding: 8px 18px;
+      border-radius: 8px;
+      color: #f8fafc;
+      font-weight: 600;
+      margin-bottom: 24px;
+      font-size: 1rem;
+    }
+
+    .cta-group {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 26px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: transform 0.2s, background 0.2s;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+    .btn-whatsapp { background: var(--whatsapp); color: var(--white); }
+    .btn-whatsapp:hover { background: var(--whatsapp-dark); }
+    .btn-call { background: var(--accent); color: var(--primary); }
+    .btn-call:hover { background: var(--accent-hover); }
+
+    section { padding: 55px 20px; max-width: 1150px; margin: auto; }
+
+    .section-title { text-align: center; margin-bottom: 36px; }
+    .section-title h2 { font-size: 1.9rem; color: var(--primary); margin-bottom: 8px; }
+    .section-title p { color: #64748b; max-width: 680px; margin: auto; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      border-top: 4px solid var(--accent);
+      transition: transform 0.2s;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+    .card-icon { font-size: 2.3rem; margin-bottom: 12px; }
+    .card h3 { color: var(--primary); margin-bottom: 8px; font-size: 1.18rem; }
+    .card p { font-size: 0.95rem; color: #475569; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+    .gallery-item {
+      background: var(--white);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+      border: 1px solid #e2e8f0;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      display: block;
+      background: #1e293b;
+    }
+    .gallery-caption {
+      padding: 12px 15px;
+      font-weight: 700;
+      color: var(--primary);
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    .why-bg { background: #eef2f6; max-width: 100%; padding: 55px 20px; }
+    .why-container { max-width: 1150px; margin: auto; }
+    .why-card {
+      background: var(--white);
+      padding: 22px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+    }
+
+    .steps-bg {
+      background: var(--primary);
+      color: var(--white);
+      max-width: 100%;
+      padding: 55px 20px;
+    }
+    .steps-container { max-width: 1150px; margin: auto; }
+    .steps-bg .section-title h2 { color: var(--white); }
+    .steps-bg .section-title p { color: #94a3b8; }
+
+    .step-card {
+      background: var(--secondary);
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      border: 1px solid #334155;
+    }
+
+    .step-num {
+      width: 42px; height: 42px;
+      background: var(--accent); color: var(--primary);
+      font-weight: 800; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 1.2rem; margin-bottom: 14px;
+    }
+
+    .form-box {
+      background: var(--white);
+      padding: 32px;
+      border-radius: 14px;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+      max-width: 680px;
+      margin: auto;
+    }
+
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; font-weight: 600; margin-bottom: 6px; color: var(--primary); }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 12px 14px;
+      border: 1px solid #cbd5e1; border-radius: 8px;
+      font-size: 1rem; font-family: inherit;
+      background: #fff;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: none; border-color: var(--accent);
+    }
+
+    .form-note {
+      text-align: center;
+      font-size: 0.86rem;
+      color: #64748b;
+      margin-top: 12px;
+    }
+
+    .areas-bar {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px;
+    }
+    .area-tag {
+      background: #e2e8f0; color: var(--primary);
+      padding: 8px 15px; border-radius: 50px; font-weight: 600; font-size: 0.88rem;
+    }
+
+    footer {
+      background: #090e1a;
+      color: #94a3b8;
+      text-align: center;
+      padding: 35px 20px;
+      margin-top: 30px;
+    }
+    .seo-tags {
+      max-width: 850px;
+      margin: 15px auto 0;
+      font-size: 0.8rem;
+      color: #64748b;
+    }
+
+    .mobile-sticky {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: var(--primary);
+      padding: 10px;
+      gap: 10px;
+      z-index: 999;
+      box-shadow: 0 -2px 12px rgba(0,0,0,0.25);
+    }
+    .mobile-sticky a {
+      flex: 1;
+      text-align: center;
+      padding: 12px;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .floating-wa {
+      position: fixed; bottom: 22px; right: 22px;
+      background: var(--whatsapp); color: white;
+      width: 60px; height: 60px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.8rem; box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      text-decoration: none; z-index: 998; transition: transform 0.2s;
+    }
+    .floating-wa:hover { transform: scale(1.1); }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 1.7rem; }
+      .form-box { padding: 20px; }
+      .floating-wa { display: none; }
+      .mobile-sticky { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <span data-i18n="hoursBadge">🕒 Open Daily: 7:00 AM – 11:00 PM | All Dammam & Nearby Areas | 📞 0511597272</span>
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo">
+        <span>♻️</span>
+        <span data-i18n="brand">Dammam Scrap Buyer</span>
+      </div>
+      <div class="lang-buttons">
+        <button class="lang-btn" onclick="setLanguage('ar')" id="btn-ar">العربية</button>
+        <button class="lang-btn active" onclick="setLanguage('en')" id="btn-en">English</button>
+        <button class="lang-btn" onclick="setLanguage('bn')" id="btn-bn">বাংলা</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-content">
+      <div class="badge" data-i18n="heroBadge">📍 All Dammam & All Surrounding Areas (جميع أحياء الدمام وما حولها)</div>
+      <h1 data-i18n="heroTitle">We Buy All Kinds of Scrap & Old Materials at Best Cash Prices</h1>
+      <p data-i18n="heroSubtitle">Iron, Copper, Steel, Aluminum, Used AC, Electric Motors, Electronics, Cables & All Mixed Scrap. Free pickup & instant cash payment!</p>
+
+      <div class="contact-pill" data-i18n="contactPerson">
+        👤 Contact: Hasan &nbsp;|&nbsp; 📞 0511597272
+      </div>
+
+      <div class="cta-group">
+        <a id="heroWaBtn" href="https://wa.me/966511597272?text=Hello%20Hasan%2C%20I%20want%20to%20sell%20scrap%20in%20Dammam." class="btn btn-whatsapp" target="_blank">
+          <span>💬</span> <span data-i18n="btnWhatsapp">WhatsApp: 0511597272</span>
+        </a>
+        <a href="tel:+966511597272" class="btn btn-call">
+          <span>📞</span> <span data-i18n="btnCall">Call Now: 0511597272</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="section-title">
+      <h2 data-i18n="catTitle">What Scrap Materials Do We Buy?</h2>
+      <p data-i18n="catSubtitle">From small home items to large factory or warehouse clearance — we buy everything!</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="card-icon">🏗️</div>
+        <h3 data-i18n="c1Title">Iron & Steel Scrap</h3>
+        <p data-i18n="c1Desc">Heavy iron, steel rods, pipes, metal sheets, construction scrap, and demolition iron.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔌</div>
+        <h3 data-i18n="c2Title">Copper, Brass & Cables</h3>
+        <p data-i18n="c2Desc">Red & yellow copper, electrical cables, burnt wires, transformers, and brass at top rates.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🪙</div>
+        <h3 data-i18n="c3Title">Aluminum & Stainless Steel</h3>
+        <p data-i18n="c3Desc">Window frames, aluminum sheets, doors, cans, stainless steel kitchen/factory items.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">❄️</div>
+        <h3 data-i18n="c4Title">Old AC & Electric Motors</h3>
+        <p data-i18n="c4Desc">Split AC, window AC, central chillers, compressors, water pumps, and all electric motors.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💻</div>
+        <h3 data-i18n="c5Title">Electronics & Batteries</h3>
+        <p data-i18n="c5Desc">Old computers, circuit boards, UPS, car/truck batteries, generators, fridges, and office IT scrap.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏭</div>
+        <h3 data-i18n="c6Title">Factory, Car & All Mixed Scrap</h3>
+        <p data-i18n="c6Desc">Warehouse clearance, old machinery, car parts, workshop scrap, and any other old materials.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 10px;">
+    <div class="section-title">
+      <h2 data-i18n="galTitle">Our Scrap Pickup & Materials</h2>
+      <p data-i18n="galSubtitle">Fast pickup truck service across all Dammam areas with instant payment.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='260'%3E%3Crect width='400' height='260' fill='%231e293b'/%3E%3Ctext x='50%25' y='45%25' dominant-baseline='middle' text-anchor='middle' font-size='55'%3E🔌%3C/text%3E%3Ctext x='50%25' y='72%25' dominant-baseline='middle' text-anchor='middle' fill='%23f59e0b' font-family='sans-serif' font-size='18' font-weight='bold'%3ECopper &amp; Cables%3C/text%3E%3C/svg%3E" alt="Copper and Cables Scrap Dammam">
+        <div class="gallery-caption" data-i18n="g1Cap">Copper, Brass &amp; Cables</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='260'%3E%3Crect width='400' height='260' fill='%230f172a'/%3E%3Ctext x='50%25' y='45%25' dominant-baseline='middle' text-anchor='middle' font-size='55'%3E🏗️%3C/text%3E%3Ctext x='50%25' y='72%25' dominant-baseline='middle' text-anchor='middle' fill='%23f59e0b' font-family='sans-serif' font-size='18' font-weight='bold'%3EIron &amp; Steel%3C/text%3E%3C/svg%3E" alt="Iron and Steel Scrap Dammam">
+        <div class="gallery-caption" data-i18n="g2Cap">Iron, Steel &amp; Factory Scrap</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='260'%3E%3Crect width='400' height='260' fill='%231e293b'/%3E%3Ctext x='50%25' y='45%25' dominant-baseline='middle' text-anchor='middle' font-size='55'%3E❄️%3C/text%3E%3Ctext x='50%25' y='72%25' dominant-baseline='middle' text-anchor='middle' fill='%23f59e0b' font-family='sans-serif' font-size='18' font-weight='bold'%3EUsed AC &amp; Motors%3C/text%3E%3C/svg%3E" alt="Used AC and Motors Scrap Dammam">
+        <div class="gallery-caption" data-i18n="g3Cap">Old AC, Chillers &amp; Motors</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='260'%3E%3Crect width='400' height='260' fill='%230f172a'/%3E%3Ctext x='50%25' y='45%25' dominant-baseline='middle' text-anchor='middle' font-size='55'%3E🚚%3C/text%3E%3Ctext x='50%25' y='72%25' dominant-baseline='middle' text-anchor='middle' fill='%2325D366' font-family='sans-serif' font-size='18' font-weight='bold'%3EFree Pickup Truck%3C/text%3E%3C/svg%3E" alt="Free Scrap Pickup Truck Dammam">
+        <div class="gallery-caption" data-i18n="g4Cap">Free Pickup &amp; Instant Cash</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="why-bg">
+    <div class="why-container">
+      <div class="section-title">
+        <h2 data-i18n="whyTitle">Why Sell Your Scrap to Us?</h2>
+        <p data-i18n="whySubtitle">Trusted, fast, and honest scrap buying service across all of Dammam & nearby areas.</p>
+      </div>
+      <div class="grid">
+        <div class="why-card">
+          <div class="card-icon">💰</div>
+          <h3 data-i18n="w1Title">Highest Market Price</h3>
+          <p data-i18n="w1Desc">Daily updated Saudi scrap market prices so you always get top value.</p>
+        </div>
+        <div class="why-card">
+          <div class="card-icon">⚖️</div>
+          <h3 data-i18n="w2Title">Honest Digital Scale</h3>
+          <p data-i18n="w2Desc">100% accurate electronic weighing right in front of you.</p>
+        </div>
+        <div class="why-card">
+          <div class="card-icon">🚚</div>
+          <h3 data-i18n="w3Title">Free Pickup Truck</h3>
+          <p data-i18n="w3Desc">We come to your home, shop, or factory anywhere in Dammam with our own labor and truck.</p>
+        </div>
+        <div class="why-card">
+          <div class="card-icon">🤝</div>
+          <h3 data-i18n="w4Title">Instant Cash / Transfer</h3>
+          <p data-i18n="w4Desc">Get paid immediately in Cash, STC Pay, or Saudi Bank Transfer on the spot.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="steps-bg">
+    <div class="steps-container">
+      <div class="section-title">
+        <h2 data-i18n="stepTitle">Sell Your Scrap in 3 Easy Steps</h2>
+        <p data-i18n="stepSubtitle">Fast pickup across all Dammam districts and surrounding cities.</p>
+      </div>
+      <div class="grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3 data-i18n="s1Title">Send Photos & Location</h3>
+          <p data-i18n="s1Desc">Send scrap photos and your WhatsApp location to Hasan (0511597272).</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3 data-i18n="s2Title">Get Instant Quote</h3>
+          <p data-i18n="s2Desc">We review your items and give you the best price immediately.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3 data-i18n="s3Title">Pickup & Instant Pay</h3>
+          <p data-i18n="s3Desc">Our team collects the scrap and pays you on the spot.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="sell-form">
+    <div class="section-title">
+      <h2 data-i18n="formTitle">Sell Your Scrap Today</h2>
+      <p data-i18n="formSubtitle">Fill in your details below to send directly to Hasan's WhatsApp (0511597272).</p>
+    </div>
+
+    <div class="form-box">
+      <form id="scrapForm" onsubmit="sendToWhatsApp(event)">
+        <div class="form-group">
+          <label data-i18n="fName">Your Name</label>
+          <input type="text" id="sellerName" required data-i18n-placeholder="pName" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label data-i18n="fPhone">Mobile / WhatsApp Number</label>
+          <input type="tel" id="sellerPhone" required data-i18n-placeholder="pPhone" placeholder="05X XXX XXXX">
+        </div>
+        <div class="form-group">
+          <label data-i18n="fCity">Location / Area</label>
+          <select id="sellerCity">
+            <option value="All Dammam Areas" data-i18n="opt1">All Dammam Areas</option>
+            <option value="Dammam - Al Khudariyah / Industrial" data-i18n="opt2">Dammam - Al Khudariyah / Industrial</option>
+            <option value="Al Khobar" data-i18n="opt3">Al Khobar</option>
+            <option value="Dhahran" data-i18n="opt4">Dhahran</option>
+            <option value="Qatif & Saihat" data-i18n="opt5">Qatif & Saihat</option>
+            <option value="Jubail" data-i18n="opt6">Jubail</option>
+            <option value="Ras Tanura / Anak" data-i18n="opt7">Ras Tanura / Anak</option>
+            <option value="Abqaiq / Al-Ahsa" data-i18n="opt8">Abqaiq / Al-Ahsa</option>
+            <option value="Other Nearby Area" data-i18n="opt9">Other Nearby Area</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label data-i18n="fItem">Scrap Material Type</label>
+          <input type="text" id="scrapType" required data-i18n-placeholder="pItem" placeholder="Copper, Iron, AC, Motors, Electronics...">
+        </div>
+        <div class="form-group">
+          <label data-i18n="fNotes">Details / Approximate Weight (Optional)</label>
+          <textarea id="scrapNotes" rows="3" data-i18n-placeholder="pNotes" placeholder="Details or exact location..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-whatsapp" style="width: 100%; justify-content: center;">
+          <span>💬</span> <span data-i18n="fSubmit">Send Details on WhatsApp</span>
+        </button>
+        <p class="form-note" data-i18n="formPhotoNote">📸 After WhatsApp opens, please attach photos of your scrap &amp; share your location.</p>
+      </form>
+    </div>
+
+    <div style="text-align:center; margin-top: 45px;">
+      <h3 data-i18n="areasTitle">Service Areas: All Dammam & Surrounding Areas</h3>
+      <div class="areas-bar">
+        <span class="area-tag">All Dammam (جميع أحياء الدمام)</span>
+        <span class="area-tag">Al Khudariyah (الخضرية)</span>
+        <span class="area-tag">Industrial 1 & 2 (الصناعية ١ و ٢)</span>
+        <span class="area-tag">Al Khobar (الخبر)</span>
+        <span class="area-tag">Dhahran (الظهران)</span>
+        <span class="area-tag">Qatif (القطيف)</span>
+        <span class="area-tag">Saihat (سيهات)</span>
+        <span class="area-tag">Jubail (الجبيل)</span>
+        <span class="area-tag">Ras Tanura (رأس تنورة)</span>
+        <span class="area-tag">Abqaiq (بقيق)</span>
+        <span class="area-tag">Al-Ahsa (الأحساء)</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong data-i18n="brand">Dammam Scrap Buyer</strong> &bull; <span data-i18n="footerContact">Hasan: 0511597272 (+966 51 159 7272)</span></p>
+    <p style="margin-top: 6px;" data-i18n="footerDesc">Serving All of Dammam & All Surrounding Areas — Iron, Copper, Steel, Aluminum, AC, Motors & Electronics</p>
+    <p style="font-size: 0.85rem; margin-top: 8px;" data-i18n="footerCopy">© 2026 Dammam Scrap Buyer | All Rights Reserved</p>
+    <div class="seo-tags">
+      شراء سكراب الدمام 0511597272 • شراء سكراب الخضرية الدمام • شراء حديد مستعمل الدمام • شراء نحاس الدمام • شراء مكيفات سكراب الدمام • شراء ألمنيوم ومواتير الدمام • شراء إلكترونيات الخبر والجبيل والقطيف • Dammam Scrap Buyer Hasan
+    </div>
+  </footer>
+
+  <a id="floatWaBtn" href="https://wa.me/966511597272?text=Hello%20Hasan%2C%20I%20want%20to%20sell%20scrap%20in%20Dammam." class="floating-wa" target="_blank" title="WhatsApp Hasan: 0511597272">💬</a>
+
+  <div class="mobile-sticky">
+    <a id="stickyWaBtn" href="https://wa.me/966511597272?text=Hello%20Hasan%2C%20I%20want%20to%20sell%20scrap%20in%20Dammam." style="background: var(--whatsapp); color: #fff;" target="_blank">💬 <span data-i18n="stickyWa">WhatsApp</span></a>
+    <a href="tel:+966511597272" style="background: var(--accent); color: var(--primary);">📞 0511597272</a>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = "966511597272";
+
+    const waQuickMessages = {
+      en: "Hello Hasan, I want to sell scrap in Dammam.",
+      ar: "السلام عليكم حسن، أريد بيع سكراب في الدمام.",
+      bn: "আসসালামু আলাইকুম হাসান, আমি দাম্মামে স্ক্র্যাপ বিক্রি করতে চাই।"
+    };
+
+    const translations = {
+      en: {
+        hoursBadge: "🕒 Open Daily: 7:00 AM – 11:00 PM | All Dammam & Nearby Areas | 📞 0511597272",
+        brand: "Dammam Scrap Buyer",
+        heroBadge: "📍 All Dammam & All Surrounding Areas (جميع أحياء الدمام وما حولها)",
+        heroTitle: "We Buy All Kinds of Scrap & Old Materials at Best Cash Prices",
+        heroSubtitle: "Iron, Copper, Steel, Aluminum, Used AC, Electric Motors, Electronics, Cables & All Mixed Scrap. Free pickup & instant cash payment!",
+        contactPerson: "👤 Contact: Hasan  |  📞 0511597272",
+        btnWhatsapp: "WhatsApp: 0511597272",
+        btnCall: "Call Now: 0511597272",
+        stickyWa: "WhatsApp",
+        catTitle: "What Scrap Materials Do We Buy?",
+        catSubtitle: "From small home items to large factory or warehouse clearance — we buy everything!",
+        c1Title: "Iron & Steel Scrap",
+        c1Desc: "Heavy iron, steel rods, pipes, metal sheets, construction scrap, and demolition iron.",
+        c2Title: "Copper, Brass & Cables",
+        c2Desc: "Red & yellow copper, electrical cables, burnt wires, transformers, and brass at top rates.",
+        c3Title: "Aluminum & Stainless Steel",
+        c3Desc: "Window frames, aluminum sheets, doors, cans, stainless steel kitchen/factory items.",
+        c4Title: "Old AC & Electric Motors",
+        c4Desc: "Split AC, window AC, central chillers, compressors, water pumps, and all electric motors.",
+        c5Title: "Electronics & Batteries",
+        c5Desc: "Old computers, circuit boards, UPS, car/truck batteries, generators, fridges, and office IT scrap.",
+        c6Title: "Factory, Car & All Mixed Scrap",
+        c6Desc: "Warehouse clearance, old machinery, car parts, workshop scrap, and any other old materials.",
+        galTitle: "Our Scrap Pickup & Materials",
+        galSubtitle: "Fast pickup truck service across all Dammam areas with instant payment.",
+        g1Cap: "Copper, Brass & Cables",
+        g2Cap: "Iron, Steel & Factory Scrap",
+        g3Cap: "Old AC, Chillers & Motors",
+        g4Cap: "Free Pickup & Instant Cash",
+        whyTitle: "Why Sell Your Scrap to Us?",
+        whySubtitle: "Trusted, fast, and honest scrap buying service across all of Dammam & nearby areas.",
+        w1Title: "Highest Market Price",
+        w1Desc: "Daily updated Saudi scrap market prices so you always get top value.",
+        w2Title: "Honest Digital Scale",
+        w2Desc: "100% accurate electronic weighing right in front of you.",
+        w3Title: "Free Pickup Truck",
+        w3Desc: "We come to your home, shop, or factory anywhere in Dammam with our own labor and truck.",
+        w4Title: "Instant Cash / Transfer",
+        w4Desc: "Get paid immediately in Cash, STC Pay, or Saudi Bank Transfer on the spot.",
+        stepTitle: "Sell Your Scrap in 3 Easy Steps",
+        stepSubtitle: "Fast pickup across all Dammam districts and surrounding cities.",
+        s1Title: "Send Photos & Location",
+        s1Desc: "Send scrap photos and your WhatsApp location to Hasan (0511597272).",
+        s2Title: "Get Instant Quote",
+        s2Desc: "We review your items and give you the best price immediately.",
+        s3Title: "Pickup & Instant Pay",
+        s3Desc: "Our team collects the scrap and pays you on the spot.",
+        formTitle: "Sell Your Scrap Today",
+        formSubtitle: "Fill in your details below to send directly to Hasan's WhatsApp (0511597272).",
+        fName: "Your Name",
+        pName: "Enter your name",
+        fPhone: "Mobile / WhatsApp Number",
+        pPhone: "05X XXX XXXX",
+        fCity: "Location / Area",
+        opt1: "All Dammam Areas",
+        opt2: "Dammam - Al Khudariyah / Industrial",
+        opt3: "Al Khobar",
+        opt4: "Dhahran",
+        opt5: "Qatif & Saihat",
+        opt6: "Jubail",
+        opt7: "Ras Tanura / Anak",
+        opt8: "Abqaiq / Al-Ahsa",
+        opt9: "Other Nearby Area",
+        fItem: "Scrap Material Type",
+        pItem: "Copper, Iron, AC, Motors, Electronics...",
+        fNotes: "Details / Approximate Weight (Optional)",
+        pNotes: "Details or exact location...",
+        fSubmit: "Send Details on WhatsApp",
+        formPhotoNote: "📸 After WhatsApp opens, please attach photos of your scrap & share your location.",
+        areasTitle: "Service Areas: All Dammam & Surrounding Areas",
+        footerContact: "Hasan: 0511597272 (+966 51 159 7272)",
+        footerDesc: "Serving All of Dammam & All Surrounding Areas — Iron, Copper, Steel, Aluminum, AC, Motors & Electronics",
+        footerCopy: "© 2026 Dammam Scrap Buyer | All Rights Reserved"
+      },
+      ar: {
+        hoursBadge: "🕒 نعمل يومياً: 7 صباحاً – 11 مساءً | كل أحياء الدمام وما حولها | 📞 0511597272",
+        brand: "شراء سكراب الدمام",
+        heroBadge: "📍 جميع أحياء الدمام والمناطق المجاورة",
+        heroTitle: "نشتري جميع أنواع السكراب والمواد المستعملة بأعلى الأسعار كاش",
+        heroSubtitle: "حديد، نحاس، ستيل، ألمنيوم، مكيفات مستعملة، مواتير، إلكترونيات، كيابل وسكراب المصانع. خدمة نقل مجانية ودفع فوري!",
+        contactPerson: "👤 المسؤول: حسن  |  📞 0511597272",
+        btnWhatsapp: "واتساب: 0511597272",
+        btnCall: "اتصل الآن: 0511597272",
+        stickyWa: "واتساب",
+        catTitle: "ما هي أنواع السكراب التي نشتريها؟",
+        catSubtitle: "نشتري الكميات الصغيرة والكبيرة من المنازل، المحلات، الورش والمصانع في كل الدمام.",
+        c1Title: "سكراب الحديد والصلب",
+        c1Desc: "الحديد الثقيل، أسياخ البناء، المواسير، ألواح الحديد ومخلفات الهدم والمشاريع.",
+        c2Title: "النحاس والكيابل الكهربائية",
+        c2Desc: "النحاس الأحمر والأصفر، الكيابل الكهربائية، الأسلاك المحروقة والمحولات بأعلى سعر.",
+        c3Title: "سكراب الألمنيوم والستانلس ستيل",
+        c3Desc: "إطارات النوافذ، ألواح الألمنيوم، الأبواب، العلب ومعدات المطابخ والمصانع.",
+        c4Title: "مكيفات ومواتير مستعملة",
+        c4Desc: "مكيفات سبليت وشباك، مكيفات مركزية، كمبروسرات، مضخات مياه ومواتير كهربائية.",
+        c5Title: "الإلكترونيات والبطاريات",
+        c5Desc: "أجهزة الكمبيوتر، اللوحات الإلكترونية، البطاريات، المولدات، الثلاجات وأجهزة المكاتب.",
+        c6Title: "سكراب المصانع والسيارات والمختلط",
+        c6Desc: "تصفية المستودعات، المعدات القديمة، قطع غيار السيارات، وجميع أنواع الخردة.",
+        galTitle: "خدمات نقل وشراء السكراب",
+        galSubtitle: "نصل إلى موقعك في جميع أحياء الدمام بسيارتنا مع دفع فوري.",
+        g1Cap: "النحاس والكيابل الكهربائية",
+        g2Cap: "سكراب الحديد والمصانع",
+        g3Cap: "مكيفات ومواتير مستعملة",
+        g4Cap: "نقل مجاني ودفع فوري كاش",
+        whyTitle: "لماذا تبيع السكراب لنا؟",
+        whySubtitle: "خدمة موثوقة وسريعة وأمينة لشراء السكراب في كل أحياء الدمام والمناطق المجاورة.",
+        w1Title: "أعلى سعر في السوق",
+        w1Desc: "أسعار محدثة يومياً حسب سوق السكراب السعودي لضمان أفضل عائد لك.",
+        w2Title: "ميزان إلكتروني دقيق",
+        w2Desc: "وزن شفاف ودقيق 100% أمام عينك.",
+        w3Title: "نقل مجاني من موقعك",
+        w3Desc: "نصلك بسيارتنا وعمالنا إلى منزلك أو محلك أو مصنعك في أي مكان بالدمام مجاناً.",
+        w4Title: "دفع فوري كاش أو تحويل",
+        w4Desc: "استلم مبلغك فوراً كاش أو عبر STC Pay أو التحويل البنكي في نفس اللحظة.",
+        stepTitle: "بع السكراب في 3 خطوات سهلة",
+        stepSubtitle: "استجابة سريعة في جميع أحياء الدمام والمدن المجاورة.",
+        s1Title: "أرسل الصور والموقع",
+        s1Desc: "قم بتصوير السكراب وأرسل الصور والموقع عبر الواتساب إلى حسن (0511597272).",
+        s2Title: "احصل على تسعيرة فورية",
+        s2Desc: "نراجع المواد ونقدم لك أفضل سعر في الحال.",
+        s3Title: "النقل والدفع الفوري",
+        s3Desc: "يصل فريقنا لاستلام السكراب ويتم الدفع فوراً.",
+        formTitle: "بع السكراب الخاص بك اليوم",
+        formSubtitle: "املأ البيانات أدناه لإرسالها مباشرة إلى واتساب حسن (0511597272).",
+        fName: "الاسم",
+        pName: "اكتب اسمك هنا",
+        fPhone: "رقم الجوال / الواتساب",
+        pPhone: "05X XXX XXXX",
+        fCity: "المدينة / الحي",
+        opt1: "جميع أحياء الدمام",
+        opt2: "الدمام - الخضرية / الصناعية",
+        opt3: "الخبر",
+        opt4: "الظهران",
+        opt5: "القطيف وسيهات",
+        opt6: "الجبيل",
+        opt7: "رأس تنورة / عنك",
+        opt8: "بقيق / الأحساء",
+        opt9: "منطقة مجاورة أخرى",
+        fItem: "نوع السكراب",
+        pItem: "نحاس، حديد، مكيفات، مواتير، إلكترونيات...",
+        fNotes: "الوزن التقريبي أو التفاصيل (اختياري)",
+        pNotes: "اكتب التفاصيل أو الموقع التقريبي...",
+        fSubmit: "إرسال التفاصيل عبر الواتساب",
+        formPhotoNote: "📸 بعد فتح الواتساب، يرجى إرسال صور السكراب ومشاركة الموقع.",
+        areasTitle: "مناطق الخدمة: جميع أحياء الدمام والمناطق المجاورة",
+        footerContact: "حسن: 0511597272 (966511597272+)",
+        footerDesc: "نخدم جميع أحياء الدمام وما حولها — حديد، نحاس، ستيل، ألمنيوم، مكيفات، مواتير وإلكترونيات",
+        footerCopy: "© 2026 شراء سكراب الدمام | جميع الحقوق محفوظة"
+      },
+      bn: {
+        hoursBadge: "🕒 প্রতিদিন খোলা: সকাল ৭টা – রাত ১১টা | সমগ্র দাম্মাম ও আশেপাশের এলাকা | 📞 0511597272",
+        brand: "দাম্মাম স্ক্র্যাপ বাইয়ার",
+        heroBadge: "📍 সমগ্র দাম্মাম এবং আশেপাশের সব এলাকা",
+        heroTitle: "আমরা যেকোনো ধরনের স্ক্র্যাপ ও পুরাতন মালামাল কিনি সেরা নগদ দামে",
+        heroSubtitle: "লোহা, তামা, স্টিল, অ্যালুমিনিয়াম, পুরাতন এসি, মটর, ইলেকট্রনিক মাল, তার এবং সব ধরনের ভাঙারি মাল। ফ্রি গাড়ি দিয়ে মাল সংগ্রহ ও তাৎক্ষণিক পেমেন্ট!",
+        contactPerson: "👤 যোগাযোগ: হাসান  |  📞 0511597272",
+        btnWhatsapp: "হোয়াটসঅ্যাপ: 0511597272",
+        btnCall: "কল করুন: 0511597272",
+        stickyWa: "হোয়াটসঅ্যাপ",
+        catTitle: "আমরা কী কী স্ক্র্যাপ বা পুরাতন মাল কিনি?",
+        catSubtitle: "বাসা-বাড়ি, দোকান, ওয়ার্কশপ ও বড় ফ্যাক্টরি থেকে অল্প বা বেশি সব ধরনের মালামাল কেনা হয়।",
+        c1Title: "লোহা ও স্টিল স্ক্র্যাপ",
+        c1Desc: "যেকোনো ধরনের ভারী লোহা, রড, পাইপ, কনস্ট্রাকশনের পুরাতন লোহা ও টিন/শিট।",
+        c2Title: "তামা, পিতল ও কেবল (তার)",
+        c2Desc: "লাল ও হলুদ তামা, ইলেকট্রিক কেবল, পোড়া তার, ট্রান্সফরমার ও পিতলের মালামাল সেরা দামে।",
+        c3Title: "অ্যালুমিনিয়াম ও এসএস (SS) স্ক্র্যাপ",
+        c3Desc: "জানালার ফ্রেম, অ্যালুমিনিয়াম শিট, দরজা, ক্যান ও কারখানার স্টেইনলেস স্টিল।",
+        c4Title: "পুরাতন এসি ও ইলেকট্রিক মটর",
+        c4Desc: "স্প্লিট এসি, উইন্ডো এসি, সেন্ট্রাল এসি, কম্প্রেসর, পানির পাম্প এবং যেকোনো মটর।",
+        c5Title: "ইলেকট্রনিক মালামাল ও ব্যাটারি",
+        c5Desc: "পুরাতন কম্পিউটার, সার্কিট বোর্ড, ইউপিএস, গাড়ির ব্যাটারি, জেনারেটর, ফ্রিজ ও অফিসের মাল।",
+        c6Title: "ফ্যাক্টরি, গাড়ি ও অন্যান্য সব স্ক্র্যাপ",
+        c6Desc: "গুদাম বা ফ্যাক্টরির মালামাল, পুরাতন মেশিন, গাড়ির পার্টস ও সব ধরনের পুরাতন মালামাল।",
+        galTitle: "আমাদের স্ক্র্যাপ সংগ্রহ ও কাজের নমুনা",
+        galSubtitle: "সমগ্র দাম্মাম জুড়ে ফ্রি পিকআপ ট্রাক এবং সাথে সাথে নগদ টাকা।",
+        g1Cap: "তামা, পিতল ও ইলেকট্রিক কেবল",
+        g2Cap: "লোহা, স্টিল ও ফ্যাক্টরির স্ক্র্যাপ",
+        g3Cap: "পুরাতন এসি ও ইলেকট্রিক মটর",
+        g4Cap: "ফ্রি গাড়ি ও সাথে সাথে ক্যাশ",
+        whyTitle: "কেন আমাদের কাছে স্ক্র্যাপ বিক্রি করবেন?",
+        whySubtitle: "সমগ্র দাম্মাম ও আশেপাশের সব এলাকায় বিশ্বস্ত, দ্রুত ও সঠিক মাপে স্ক্র্যাপ কেনার সার্ভিস।",
+        w1Title: "বাজারের সর্বোচ্চ দাম",
+        w1Desc: "সৌদি মার্কেটের প্রতিদিনের সেরা রেট অনুযায়ী সর্বোচ্চ দাম দেওয়া হয়।",
+        w2Title: "সঠিক ডিজিটাল মাপ",
+        w2Desc: "আপনার চোখের সামনে ১০০% নির্ভুল ইলেকট্রনিক স্কেলে ওজন করা হয়।",
+        w3Title: "ফ্রি গাড়ি ও লেবার সুবিধা",
+        w3Desc: "দাম্মামের যেকোনো জায়গায় আমাদের নিজস্ব গাড়ি ও লোক দিয়ে মাল উঠিয়ে নেওয়া হয়।",
+        w4Title: "সাথে সাথে ক্যাশ / ব্যাংক পেমেন্ট",
+        w4Desc: "মাল নেওয়ার সাথে সাথেই নগদ ক্যাশ, STC Pay বা ব্যাংক ট্রান্সফারে টাকা পাবেন।",
+        stepTitle: "মাত্র ৩টি সহজ ধাপে আপনার স্ক্র্যাপ বিক্রি করুন",
+        stepSubtitle: "সমগ্র দাম্মাম এবং আশেপাশের যেকোনো শহরে দ্রুত সার্ভিস।",
+        s1Title: "ছবি ও লোকেশন পাঠান",
+        s1Desc: "আপনার মালের ছবি ও লোকেশন হাসানের হোয়াটসঅ্যাপে (0511597272) পাঠিয়ে দিন।",
+        s2Title: "সাথে সাথে দাম জানুন",
+        s2Desc: "মালামাল দেখে আমরা আপনাকে বাজারের সবচেয়ে ভালো দাম জানিয়ে দেব।",
+        s3Title: "গাড়িতে সংগ্রহ ও নগদ টাকা",
+        s3Desc: "আমাদের টিম গিয়ে মাল নিয়ে আসবে এবং সাথে সাথেই টাকা পরিশোধ করবে।",
+        formTitle: "আজই আপনার পুরাতন মালামাল বিক্রি করুন",
+        formSubtitle: "নিচের তথ্যগুলো পূরণ করে সরাসরি হাসানের হোয়াটসঅ্যাপে (0511597272) পাঠিয়ে দিন।",
+        fName: "আপনার নাম",
+        pName: "আপনার নাম লিখুন",
+        fPhone: "মোবাইল / হোয়াটসঅ্যাপ নাম্বার",
+        pPhone: "05X XXX XXXX",
+        fCity: "এলাকা / শহর",
+        opt1: "সমগ্র দাম্মাম এলাকা",
+        opt2: "দাম্মাম - আল-খুদরিয়াহ / সানাইয়া",
+        opt3: "আল-খোবার",
+        opt4: "দাহরান",
+        opt5: "কাতিফ ও সাইহাত",
+        opt6: "জুবাইল",
+        opt7: "রাস তানুরা / আনাক",
+        opt8: "আবকাইক / আল-আহসা",
+        opt9: "আশেপাশের অন্য এলাকা",
+        fItem: "কী ধরনের মালামাল বিক্রি করবেন",
+        pItem: "তামা, লোহা, এসি, মটর, ইলেকট্রনিক...",
+        fNotes: "আনুমানিক ওজন বা বিস্তারিত (ঐচ্ছিক)",
+        pNotes: "মালের বিবরণ বা সঠিক লোকেশন লিখুন...",
+        fSubmit: "হোয়াটসঅ্যাপে তথ্য পাঠান",
+        formPhotoNote: "📸 হোয়াটসঅ্যাপ ওপেন হওয়ার পর অনুগ্রহ করে আপনার মালের ছবি ও লোকেশন শেয়ার করুন।",
+        areasTitle: "আমাদের সার্ভিস এলাকা: সমগ্র দাম্মাম ও আশেপাশের সব এলাকা",
+        footerContact: "হাসান: 0511597272 (+966 51 159 7272)",
+        footerDesc: "সমগ্র দাম্মাম ও আশেপাশের সব এলাকায় লোহা, তামা, স্টিল, অ্যালুমিনিয়াম, এসি, মটর ও ইলেকট্রনিক স্ক্র্যাপের বিশ্বস্ত ক্রেতা",
+        footerCopy: "© ২০২৬ দাম্মাম স্ক্র্যাপ বাইয়ার | সর্বস্বত্ব সংরক্ষিত"
+      }
+    };
+
+    function setLanguage(lang) {
+      if (!translations[lang]) lang = 'en';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+
+      document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+      const activeBtn = document.getElementById('btn-' + lang);
+      if (activeBtn) activeBtn.classList.add('active');
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) el.textContent = translations[lang][key];
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (translations[lang][key]) el.setAttribute('placeholder', translations[lang][key]);
+      });
+
+      const waLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waQuickMessages[lang])}`;
+      ['heroWaBtn', 'floatWaBtn', 'stickyWaBtn'].forEach(id => {
+        const btn = document.getElementById(id);
+        if (btn) btn.href = waLink;
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get('lang');
+      if (urlLang && translations[urlLang]) {
+        setLanguage(urlLang);
+      }
+    });
+
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+      const name = document.getElementById('sellerName').value.trim();
+      const phone = document.getElementById('sellerPhone').value.trim();
+      const city = document.getElementById('sellerCity').value;
+      const item = document.getElementById('scrapType').value.trim();
+      const notes = document.getElementById('scrapNotes').value.trim();
+
+      const message =
+        `*New Scrap Sell Inquiry (Dammam)*%0A` +
+        `👤 Name: ${encodeURIComponent(name)}%0A` +
+        `📞 Phone: ${encodeURIComponent(phone)}%0A` +
+        `📍 Area: ${encodeURIComponent(city)}%0A` +
+        `♻️ Scrap Type: ${encodeURIComponent(item)}%0A` +
+        `📝 Details: ${encodeURIComponent(notes || 'N/A')}`;
+
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, '_blank');
+    }
+  </script>
+</body>
+</html>
