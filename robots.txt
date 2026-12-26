@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mdsanowrhusain4247-create.github.io/dammam-scrap/sitemap.xml
